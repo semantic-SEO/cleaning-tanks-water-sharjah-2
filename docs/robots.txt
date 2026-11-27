@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/cleaning-tanks-water-sharjah-2/sitemap.xml
